@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آریانا استیت — املاک لوکس</title>
+  <meta name="description" content="آریانا استیت — پلتفرم املاک لوکس و خانه‌های فراتر از تصور" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/layout.css" />
+  <link rel="stylesheet" href="../styles/sections.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__mark">A</div>
+      <div class="preloader__bar"><span></span></div>
+      <p class="preloader__text">در حال بارگذاری تجربه لوکس…</p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="آریانا استیت">
+        <span class="logo__mark">A</span>
+        <span class="logo__text">
+          <span class="logo__name">ARIANA</span>
+          <span class="logo__sub">ESTATE</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#properties" class="nav__link">خرید ملک</a>
+        <a href="#properties" class="nav__link">اجاره ملک</a>
+        <a href="#categories" class="nav__link">پروژه‌های خاص</a>
+        <a href="#about" class="nav__link">درباره ما</a>
+        <a href="#contact" class="nav__link">تماس با ما</a>
+      </nav>
+      <div class="header__actions">
+        <a href="#contact" class="btn btn--gold btn--sm">ثبت درخواست مشاوره</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="منو" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <nav class="mobile-menu__nav">
+        <a href="#properties" class="mobile-menu__link">خرید ملک</a>
+        <a href="#properties" class="mobile-menu__link">اجاره ملک</a>
+        <a href="#categories" class="mobile-menu__link">پروژه‌های خاص</a>
+        <a href="#about" class="mobile-menu__link">درباره ما</a>
+        <a href="#contact" class="mobile-menu__link">تماس با ما</a>
+        <a href="#contact" class="btn btn--gold mobile-menu__cta">ثبت درخواست مشاوره</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" id="heroBg"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__grain"></div>
+      <div class="container hero__content">
+        <div class="hero__eyebrow" data-reveal>
+          <span class="hero__eyebrow-line"></span>
+          <span>EXCLUSIVE LUXURY REAL ESTATE</span>
+        </div>
+        <h1 class="hero__title" data-reveal>
+          خانه‌ای<br />
+          <span class="hero__title-accent">فراتر از تصور شما</span>
+        </h1>
+        <p class="hero__subtitle" data-reveal>
+          انتخابی متفاوت برای سبک زندگی متفاوت
+        </p>
+        <div class="hero__ctas" data-reveal>
+          <a href="#properties" class="btn btn--gold btn--lg magnetic">مشاهده املاک</a>
+          <a href="#contact" class="btn btn--ghost btn--lg">ثبت درخواست مشاوره</a>
+        </div>
+        <div class="hero__stats" data-reveal>
+          <div class="hero__stat">
+            <span class="hero__stat-num">۱۲۰۰+</span>
+            <span class="hero__stat-label">ملک ثبت‌شده</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">۸۵۰+</span>
+            <span class="hero__stat-label">معامله موفق</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">۱۵</span>
+            <span class="hero__stat-label">سال تجربه</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__float" id="heroFloat">
+        <div class="hero__float-card">
+          <div class="hero__float-img"></div>
+          <div class="hero__float-info">
+            <span class="hero__float-tag">پروژه ویژه</span>
+            <h3>ویلای مدرن در نیاوران</h3>
+            <p>۴۵۰ متر · ۴ خواب · ۳ پارکینگ</p>
+            <span class="hero__float-price">۸۵ میلیارد تومان</span>
+          </div>
+        </div>
+      </div>
+      <a href="#search" class="hero__scroll" aria-label="اسکرول">
+        <span>کشف کنید</span>
+        <svg width="18" height="30" viewBox="0 0 18 30" fill="none"><rect x="1" y="1" width="16" height="28" rx="8" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="9" r="2" fill="currentColor"><animate attributeName="cy" values="9;19;9" dur="1.8s" repeatCount="indefinite"/></circle></svg>
+      </a>
+    </section>
+
+    <!-- Search -->
+    <section class="search" id="search">
+      <div class="container">
+        <div class="search__panel" data-reveal>
+          <div class="search__head">
+            <h2 class="search__title">جستجوی ملک</h2>
+            <p class="search__sub">ملک رویایی خود را در چند ثانیه بیابید</p>
+          </div>
+          <form class="search__form" id="searchForm">
+            <div class="search__row">
+              <div class="field">
+                <label>نوع معامله</label>
+                <select id="dealType">
+                  <option value="all">همه</option>
+                  <option value="buy">خرید</option>
+                  <option value="rent">اجاره</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>نوع ملک</label>
+                <select id="propertyType">
+                  <option value="all">همه</option>
+                  <option value="apartment">آپارتمان</option>
+                  <option value="villa">ویلا</option>
+                  <option value="land">زمین</option>
+                  <option value="commercial">تجاری</option>
+                  <option value="penthouse">پنت‌هاوس</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>شهر / منطقه</label>
+                <select id="location">
+                  <option value="all">همه مناطق</option>
+                  <option value="niavaran">نیاوران</option>
+                  <option value="zafaranieh">زعفرانیه</option>
+                  <option value="lavasan">لواسان</option>
+                  <option value="vanak">ونک</option>
+                  <option value="pasdaran">پاسداران</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>اتاق خواب</label>
+                <select id="bedrooms">
+                  <option value="all">همه</option>
+                  <option value="1">۱</option>
+                  <option value="2">۲</option>
+                  <option value="3">۳</option>
+                  <option value="4">۴+</option>
+                </select>
+              </div>
+            </div>
+            <div class="search__row search__row--2">
+              <div class="field">
+                <label>حداقل قیمت (میلیارد تومان)</label>
+                <input type="number" id="minPrice" placeholder="مثلاً ۵" min="0" />
+              </div>
+              <div class="field">
+                <label>حداکثر قیمت (میلیارد تومان)</label>
+                <input type="number" id="maxPrice" placeholder="مثلاً ۵۰" min="0" />
+              </div>
+              <button type="submit" class="btn btn--gold search__btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                جستجو
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="properties" id="properties">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">FEATURED PROPERTIES</span>
+            <h2 class="section-title">املاک منتخب</h2>
+          </div>
+          <p class="section-sub">مجموعه‌ای دست‌چین از برترین املاک لوکس تهران و حومه، با معماری معاصر و موقعیت‌های استثنایی.</p>
+        </div>
+        <div class="properties__grid" id="propertiesGrid"></div>
+        <div class="properties__empty" id="propertiesEmpty" hidden>
+          <p>ملکی با این فیلترها یافت نشد. فیلترها را تغییر دهید.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Showcase -->
+    <section class="showcase" id="showcase">
+      <div class="container showcase__grid">
+        <div class="showcase__media" data-reveal>
+          <div class="showcase__img showcase__img--main"></div>
+          <div class="showcase__img showcase__img--sub"></div>
+          <div class="showcase__badge">EXCLUSIVE</div>
+        </div>
+        <div class="showcase__content" data-reveal>
+          <span class="eyebrow">EDITORIAL FEATURE</span>
+          <h2 class="showcase__title">پنت‌هاوس<br/>زعفرانیه</h2>
+          <p class="showcase__text">
+            تجربه‌ای بی‌نظیر از زندگی در ارتفاع. پنت‌هاوسی ۶۲۰ متری با تراس‌های پانوراما، استخر اختصاصی و منظرهٔ ۳۶۰ درجهٔ شهر تهران. معماری مینیمال، متریال‌های ایتالیایی و نورپردازی هوشمند.
+          </p>
+          <ul class="showcase__specs">
+            <li><strong>۶۲۰</strong><span>متر مربع</span></li>
+            <li><strong>۵</strong><span>اتاق خواب</span></li>
+            <li><strong>۶</strong><span>سرویس</span></li>
+            <li><strong>۳</strong><span>پارکینگ</span></li>
+          </ul>
+          <div class="showcase__price">۱۸۰ میلیارد تومان</div>
+          <a href="#contact" class="btn btn--gold">درخواست بازدید خصوصی</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">COLLECTIONS</span>
+            <h2 class="section-title">دسته‌بندی املاک</h2>
+          </div>
+        </div>
+        <div class="categories__grid">
+          <a href="#properties" class="cat cat--tall" data-cat="apartment">
+            <div class="cat__bg cat__bg--1"></div>
+            <div class="cat__overlay"></div>
+            <div class="cat__content">
+              <span class="cat__num">01</span>
+              <h3>آپارتمان‌های لوکس</h3>
+              <p>زندگی مدرن در بهترین لوکیشن‌ها</p>
+            </div>
+          </a>
+          <a href="#properties" class="cat" data-cat="villa">
+            <div class="cat__bg cat__bg--2"></div>
+            <div class="cat__overlay"></div>
+            <div class="cat__content">
+              <span class="cat__num">02</span>
+              <h3>ویلاهای مدرن</h3>
+              <p>حریم خصوصی و طبیعت</p>
+            </div>
+          </a>
+          <a href="#properties" class="cat" data-cat="penthouse">
+            <div class="cat__bg cat__bg--3"></div>
+            <div class="cat__overlay"></div>
+            <div class="cat__content">
+              <span class="cat__num">03</span>
+              <h3>پنت‌هاوس</h3>
+              <p>اوج زندگی شهری</p>
+            </div>
+          </a>
+          <a href="#properties" class="cat" data-cat="commercial">
+            <div class="cat__bg cat__bg--4"></div>
+            <div class="cat__overlay"></div>
+            <div class="cat__content">
+              <span class="cat__num">04</span>
+              <h3>املاک تجاری</h3>
+              <p>سرمایه‌گذاری هوشمند</p>
+            </div>
+          </a>
+          <a href="#properties" class="cat cat--wide" data-cat="land">
+            <div class="cat__bg cat__bg--5"></div>
+            <div class="cat__overlay"></div>
+            <div class="cat__content">
+              <span class="cat__num">05</span>
+              <h3>زمین و سرمایه‌گذاری</h3>
+              <p>فرصت‌های بی‌نظیر برای آینده</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why" id="about">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow">WHY ARIANA</span>
+          <h2 class="section-title">چرا آریانا استیت؟</h2>
+          <p class="section-sub">بیش از یک مشاور املاک — شریک شما در تصمیم‌گیری‌های بزرگ زندگی.</p>
+        </div>
+        <div class="why__grid">
+          <div class="why__card" data-reveal>
+            <div class="why__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z"/></svg>
+            </div>
+            <h3>مشاوره تخصصی</h3>
+            <p>تیمی از مشاوران با تجربه در بازار لوکس، همراه شما از انتخاب تا انتقال سند.</p>
+          </div>
+          <div class="why__card" data-reveal>
+            <div class="why__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3>فایل‌های اختصاصی</h3>
+            <p>دسترسی به فایل‌های خارج از بازار — املاکی که هرگز آگهی نمی‌شوند.</p>
+          </div>
+          <div class="why__card" data-reveal>
+            <div class="why__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+            </div>
+            <h3>کارشناسی حرفه‌ای</h3>
+            <p>ارزیابی دقیق قیمت، وضعیت حقوقی و پتانسیل سرمایه‌گذاری هر ملک.</p>
+          </div>
+          <div class="why__card" data-reveal>
+            <div class="why__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>معاملات مطمئن</h3>
+            <p>شفافیت کامل، قراردادهای استاندارد و همراهی تا لحظهٔ تحویل کلید.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" id="stats">
+      <div class="container stats__inner">
+        <div class="stat" data-counter data-target="1200" data-suffix="+">
+          <span class="stat__num">۰</span>
+          <span class="stat__label">ملک ثبت‌شده</span>
+        </div>
+        <div class="stat" data-counter data-target="850" data-suffix="+">
+          <span class="stat__num">۰</span>
+          <span class="stat__label">معامله موفق</span>
+        </div>
+        <div class="stat" data-counter data-target="15" data-suffix="">
+          <span class="stat__num">۰</span>
+          <span class="stat__label">سال تجربه</span>
+        </div>
+        <div class="stat" data-counter data-target="98" data-suffix="٪">
+          <span class="stat__num">۰</span>
+          <span class="stat__label">رضایت مشتریان</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="eyebrow">TESTIMONIALS</span>
+          <h2 class="section-title">صدای مشتریان ما</h2>
+        </div>
+        <div class="testimonials__wrap">
+          <div class="testimonials__track" id="testiTrack">
+            <!-- slides injected by JS -->
+          </div>
+          <div class="testimonials__controls">
+            <button class="testi-btn" id="testiPrev" aria-label="قبلی">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="testi-dots" id="testiDots"></div>
+            <button class="testi-btn" id="testiNext" aria-label="بعدی">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="blog" id="blog">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">JOURNAL</span>
+            <h2 class="section-title">بینش و راهنما</h2>
+          </div>
+          <a href="#" class="section-link">مشاهده همه مقالات ←</a>
+        </div>
+        <div class="blog__grid">
+          <article class="blog__card blog__card--feature" data-reveal>
+            <div class="blog__img blog__img--1"></div>
+            <div class="blog__body">
+              <span class="blog__tag">راهنمای خرید</span>
+              <h3>راهنمای کامل خرید ملک لوکس در تهران</h3>
+              <p>از انتخاب لوکیشن تا بررسی وضعیت حقوقی — هر آنچه پیش از خرید باید بدانید.</p>
+              <a href="#" class="blog__read">مطالعه مقاله</a>
+            </div>
+          </article>
+          <article class="blog__card" data-reveal>
+            <div class="blog__img blog__img--2"></div>
+            <div class="blog__body">
+              <span class="blog__tag">سرمایه‌گذاری</span>
+              <h3>بهترین مناطق برای سرمایه‌گذاری در ۱۴۰۴</h3>
+              <p>تحلیل روند بازار و مناطق با بیشترین پتانسیل رشد.</p>
+              <a href="#" class="blog__read">مطالعه مقاله</a>
+            </div>
+          </article>
+          <article class="blog__card" data-reveal>
+            <div class="blog__img blog__img--3"></div>
+            <div class="blog__body">
+              <span class="blog__tag">ویلا</span>
+              <h3>نکات مهم هنگام خرید ویلا</h3>
+              <p>بررسی سازه، دسترسی، حریم و هزینه‌های نگهداری.</p>
+              <a href="#" class="blog__read">مطالعه مقاله</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info" data-reveal>
+          <span class="eyebrow">GET IN TOUCH</span>
+          <h2 class="section-title">ثبت درخواست مشاوره</h2>
+          <p class="contact__text">کارشناسان ما در کمتر از ۲۴ ساعت با شما تماس می‌گیرند.</p>
+          <div class="contact__items">
+            <div class="contact__item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <span>تلفن</span>
+                <strong dir="ltr">+98 21 2233 4455</strong>
+              </div>
+            </div>
+            <div class="contact__item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <div>
+                <span>ایمیل</span>
+                <strong dir="ltr">info@arianaestate.ir</strong>
+              </div>
+            </div>
+            <div class="contact__item">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <span>آدرس</span>
+                <strong>تهران، زعفرانیه، خیابان مقدس اردبیلی</strong>
+              </div>
+            </div>
+          </div>
+          <div class="contact__social">
+            <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Telegram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg></a>
+            <a href="#" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm" data-reveal>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="name">نام و نام خانوادگی</label>
+              <input id="name" name="name" type="text" placeholder="نام شما" required />
+              <span class="form__error" data-error="name"></span>
+            </div>
+            <div class="form__field">
+              <label for="phone">شماره تماس</label>
+              <input id="phone" name="phone" type="tel" placeholder="۰۹۱۲…" required />
+              <span class="form__error" data-error="phone"></span>
+            </div>
+          </div>
+          <div class="form__field">
+            <label for="email">ایمیل</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" />
+            <span class="form__error" data-error="email"></span>
+          </div>
+          <div class="form__field">
+            <label for="interest">نوع درخواست</label>
+            <select id="interest" name="interest">
+              <option>خرید ملک</option>
+              <option>اجاره ملک</option>
+              <option>سرمایه‌گذاری</option>
+              <option>مشاوره عمومی</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label for="message">پیام</label>
+            <textarea id="message" name="message" rows="4" placeholder="توضیحات شما…" required></textarea>
+            <span class="form__error" data-error="message"></span>
+          </div>
+          <button type="submit" class="btn btn--gold btn--full">ارسال درخواست</button>
+          <div class="form__success" id="formSuccess" hidden>
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+            <p>درخواست شما با موفقیت ثبت شد. به زودی با شما تماس می‌گیریم.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div>
+          <h2>عضویت در خبرنامه</h2>
+          <p>جدیدترین املاک و فرصت‌های سرمایه‌گذاری را اولین نفر دریافت کنید.</p>
+        </div>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" placeholder="ایمیل شما" required />
+          <button type="submit" class="btn btn--gold">عضویت</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="logo logo--light">
+          <span class="logo__mark">A</span>
+          <span class="logo__text">
+            <span class="logo__name">ARIANA</span>
+            <span class="logo__sub">ESTATE</span>
+          </span>
+        </a>
+        <p>آریانا استیت — مرجع املاک لوکس و سرمایه‌گذاری در ایران. تجربه‌ای فراتر از یک معامله.</p>
+      </div>
+      <div class="footer__col">
+        <h4>خدمات</h4>
+        <a href="#">خرید ملک</a>
+        <a href="#">اجاره ملک</a>
+        <a href="#">پروژه‌های خاص</a>
+        <a href="#">سرمایه‌گذاری</a>
+      </div>
+      <div class="footer__col">
+        <h4>شرکت</h4>
+        <a href="#">درباره ما</a>
+        <a href="#">تیم ما</a>
+        <a href="#">فرصت‌های شغلی</a>
+        <a href="#">تماس با ما</a>
+      </div>
+      <div class="footer__col">
+        <h4>پشتیبانی</h4>
+        <a href="#">سوالات متداول</a>
+        <a href="#">حریم خصوصی</a>
+        <a href="#">شرایط استفاده</a>
+        <a href="#">نقشه سایت</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© ۱۴۰۴ آریانا استیت. تمامی حقوق محفوظ است.</span>
+      <span>طراحی و توسعه با دقت و عشق.</span>
+    </div>
+  </footer>
+
+  <!-- Property Modal -->
+  <div class="modal" id="propertyModal" aria-hidden="true">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true">
+      <button class="modal__close" id="modalClose" aria-label="بستن">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal__gallery">
+        <div class="modal__main-img" id="modalMainImg"></div>
+        <div class="modal__thumbs" id="modalThumbs"></div>
+      </div>
+      <div class="modal__info">
+        <span class="modal__tag" id="modalTag"></span>
+        <h2 id="modalTitle"></h2>
+        <p class="modal__location" id="modalLocation"></p>
+        <div class="modal__price" id="modalPrice"></div>
+        <div class="modal__specs" id="modalSpecs"></div>
+        <p class="modal__desc" id="modalDesc"></p>
+        <a href="#contact" class="btn btn--gold" id="modalCta">درخواست بازدید</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="../bundle.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "estate-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "املاک شهر ملک و CRM — مونوریپو (بک‌اند Python/FastAPI)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "db:dev": "node tools/pg-dev.mjs",
+    "api:install": ".\\.venv\\Scripts\\python.exe -m pip install -r apps/api/requirements.txt",
+    "db:init": ".\\.venv\\Scripts\\python.exe apps/api/app/cli.py init",
+    "db:check": ".\\.venv\\Scripts\\python.exe apps/api/app/cli.py check",
+    "api:start": ".\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir apps/api --host 127.0.0.1 --port 3001",
+    "api:dev": ".\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir apps/api --host 127.0.0.1 --port 3001 --reload",
+    "dev:web": "npm run dev --workspace @estate/web",
+    "build:web": "npm run build --workspace @estate/web",
+    "typecheck:web": "npm run typecheck --workspace @estate/web",
+    "smoke": ".\\.venv\\Scripts\\python.exe apps/api/scripts/smoke.py",
+    "smoke:2": ".\\.venv\\Scripts\\python.exe apps/api/scripts/smoke_phase2.py"
+  },
+  "devDependencies": {
+    "@embedded-postgres/windows-x64": "^19.0.0-beta.20",
+    "embedded-postgres": "^19.0.0-beta.20"
+  }
+}
