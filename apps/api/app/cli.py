@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from sqlalchemy import create_engine, text  # noqa: E402
 from sqlalchemy.engine import make_url  # noqa: E402
 
-from app.config import DATABASE_URL  # noqa: E402
+from app.config import DATABASE_URL, IS_DEV  # noqa: E402
 from app.db import SessionLocal, create_all, engine  # noqa: E402
 from app.migrations import run as run_migrations  # noqa: E402
 from app.seed import seed as run_seed  # noqa: E402
@@ -30,7 +30,7 @@ def _masked_url() -> str:
 
 
 def _ensure_database() -> None:
-    """اگر دیتابیس هدف وجود نداشته باشد، آن را روی همان کلاستر می‌سازد."""
+    """اگر دیتابیس هدف وجود نداشته باشد، آن را روی همان کلاستر می‌سازد (فقط در توسعه)."""
     url = make_url(DATABASE_URL)
     database = url.database or "estate"
     admin_engine = create_engine(url.set(database="postgres"), isolation_level="AUTOCOMMIT")
@@ -52,7 +52,8 @@ def main() -> int:
         print(__doc__)
         return 1
 
-    _ensure_database()
+    if IS_DEV:
+        _ensure_database()
 
     if command == "check":
         with engine.connect() as connection:
