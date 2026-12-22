@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -25,9 +26,25 @@ _load_env_file(BASE_DIR / ".env")
 
 API_PREFIX = "/api/v1"
 
-DATABASE_URL = os.getenv(
-    "DATABASE_URL",
-    "postgresql+pg8000://postgres:postgres@127.0.0.1:55432/estate",
+
+def _normalize_database_url(url: str) -> str:
+    """پذیرش URL استاندارد Postgres (مثل Render) و تبدیل به درایور pg8000."""
+    if url.startswith("postgres://"):
+        url = "postgresql+pg8000://" + url[len("postgres://"):]
+    elif url.startswith("postgresql://"):
+        url = "postgresql+pg8000://" + url[len("postgresql://"):]
+    parts = urlsplit(url)
+    if parts.query:
+        query = [(k, v) for k, v in parse_qsl(parts.query) if k != "sslmode"]
+        url = urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
+    return url
+
+
+DATABASE_URL = _normalize_database_url(
+    os.getenv(
+        "DATABASE_URL",
+        "postgresql+pg8000://postgres:postgres@127.0.0.1:55432/estate",
+    )
 )
 
 APP_ENV = os.getenv("APP_ENV", "development")
